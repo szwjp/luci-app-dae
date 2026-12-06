@@ -3,6 +3,6 @@
 # The archive comes from szwjp/doona's release, which publishes a .dgst beside
 # every asset; that only proves the two agree, so the value pinned here is the
 # one the build checks. Bump this file together with doona/Makefile's version.
-tag v0.1.0-rc.19
+tag v0.1.0-rc.20
 
-833071429346d927ce712854cbf8a8544916c4089a1ceb1c654dca3adde9a080  doona-0.1.0-rc.19.tar.gz
+86c11d0b0d36ef23eb3cd3df959e5a76aaf16b30dfc39adfb43576187d3500a2  doona-0.1.0-rc.20.tar.gz

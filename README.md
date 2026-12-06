@@ -273,6 +273,6 @@ fakeroot），或者手动在 Linux 上跑。
 * `dae`：AGPL-3.0-only。本仓库分发的二进制来自 `szwjp/dae` 的发布，对应源码就是
   该发布 tag 的源码树。
 * `luci-app-dae`：GPL-3.0-only。
-* `doona`：GPL-3.0-only，许可证与第三方声明随包安装在 `/usr/share/doc/doona/`。
+* `doona`：AGPL-3.0-only（其中来自早期贡献者的文件仍为 GPL-3.0-only），许可证与第三方声明随包安装在 `/usr/share/doc/doona/`。
 
-AGPL 与 GPL 兼容。各包是独立的程序，通过 HTTP 通信。
+AGPL-3.0 与 GPL-3.0 兼容。各包是独立的程序，通过 HTTP 通信。
